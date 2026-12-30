@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "ignatiliya.widget-tilt",
+  "name": "@name",
+  "version": "1.0.0",
+  "description": "@description",
+  "authors": [
+    "ignatiliya"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/ignatiliya1/serpantinum-widget-tilt",
+  "tags": [
+    "widgets",
+    "rotate",
+    "tilt",
+    "perspective"
+  ],
+  "serpantinum": ">=2.8.2",
+  "api": 1,
+  "icon": "󰑵",
+  "i18n": "i18n",
+  "main": "Main.qml"
+}

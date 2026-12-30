@@ -1,0 +1,7 @@
+{
+  "name": "Widget tilt",
+  "description": "Turn any desktop widget to any angle, or pull its corners so it lies in perspective, like a sign on a wall",
+  "help": "Drag a corner to tilt, the round handle to turn. Shift snaps",
+  "straighten": "Straighten",
+  "done": "Done"
+}
